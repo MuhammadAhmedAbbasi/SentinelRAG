@@ -1,0 +1,58 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentinel-rag"
+version = "0.1.0"
+description = "Sentinel RAG - Advanced Medical Agentic AI with Multi-modal Support"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Your Name", email = "your.email@example.com"}
+]
+keywords = ["rag", "medical-ai", "agentic", "langgraph", "streamlit"]
+dependencies = [
+    "langchain",
+    "datasets",
+    "chromadb",
+    "pinecone",
+    "modelscope",
+    "pyaudio",
+    "tavily-python",
+    "streamlit",
+    "websockets",
+    "langgraph",
+    "langchain-google-genai",
+    "langchain-ollama",
+    "langchain-community",
+    "langchain-milvus",
+    "funasr",
+    "pydantic",
+    "pydantic-settings",
+    "python-dotenv",
+    "pinecone-text",
+    "ipython"
+]
+
+[project.urls]
+"Homepage" = "https://github.com/yourusername/SentinelRAG"
+"Bug Tracker" = "https://github.com/yourusername/SentinelRAG/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]
+
+[tool.ruff]
+# Settings for the Ruff linter (optional but recommended)
+line-length = 88
+target-version = "py310"
+
+[tool.pytest.ini_options]
+# Settings for pytest (if you add tests later)
+minversion = "6.0"
+addopts = "-ra -q"
+testpaths = [
+    "tests",
+]
