@@ -2,7 +2,8 @@
 
 **Sentinel RAG** is a sophisticated, privacy-focused Medical AI Assistant designed to answer complex clinical queries with high accuracy. Built on an **Agentic RAG (Retrieval-Augmented Generation)** architecture, it features self-correcting workflows, multi-modal input (Audio/Text), and a dual-mode search strategy (Internal Knowledge Base vs. Live Web Search).
 
-Frontend.png
+![Uploading image.png…]()
+
 
 demo.mp4
 
